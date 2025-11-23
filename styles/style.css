@@ -1,0 +1,169 @@
+/* ---------------- GLOBAL LAYOUT ---------------- */
+body {
+  background-color: #1e1e1e;
+}
+
+/* Page Title */
+.title {
+  text-align: left;
+  font-weight: 700;
+  color: #ffffff;
+  font-family: monospace;
+  margin-top: 0px;
+  margin-bottom: 15px;
+}
+
+/* Code Editor TextArea */
+textarea {
+  background-color: #222 !important;
+  color: #ffffff !important;
+  border-radius: 10px !important;
+  font-family: monospace !important;
+  font-size: 15px !important;
+  padding: 12px !important;
+  border: 1px solid #444 !important;
+}
+
+/* ---------------- BUTTONS ---------------- */
+div.stButton > button {
+  font-weight: bold !important;
+  border-radius: 6px !important;
+  color: white !important;
+  background-color: #111 !important;
+  border: 1px solid #333 !important;
+  transition: 0.2s ease-in-out;
+  width: 100% !important;
+  padding: 10px 0 !important;
+}
+
+div.stButton > button:hover {
+  background-color: #333 !important;
+  border-color: #555 !important;
+}
+
+/* ---------------- EXECUTION LOG ---------------- */
+.log-title {
+  font-weight: bold;
+  color: #ffffff;
+  text-align: center;
+  margin-bottom: 10px;
+  font-size: 17px;
+}
+
+/* Execution log container block */
+.log-box {
+  background-color: #111111 !important;
+  border: 1px solid #333 !important;
+  border-radius: 10px !important;
+  padding: 12px !important;
+  height: 280px !important;
+  overflow-y: auto !important;
+  margin-bottom: 10px !important;
+}
+
+/* Clean Console Text */
+.log-text {
+  color: #00ff88 !important;
+  font-family: monospace;
+  font-size: 14px;
+  padding: 0 !important;
+  white-space: pre-wrap;
+  margin: 0;
+}
+
+/* ---------------- REGISTER FILE ---------------- */
+.reg-title {
+  text-align: center;
+  color: #ffffff;
+  font-weight: bold;
+  margin-bottom: 10px;
+  font-size: 18px;
+}
+
+/* Register tile container */
+.reg-box,
+.register-cell {
+  background-color: white !important;
+  border-radius: 8px !important;
+  padding: 8px 12px !important;
+  margin-bottom: 8px !important;
+  border: 1px solid #444 !important;
+  color: black !important;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-family: monospace;
+  font-size: 14px;
+  transition: 0.15s ease;
+}
+
+/* Hover effect on register boxes */
+.reg-box:hover,
+.register-cell:hover {
+  background-color: #2f2f2f !important;
+  border-color: #666 !important;
+}
+
+.reg-name {
+  font-weight: bold;
+  color: black;
+  font-size: 15px;
+}
+
+.reg-value {
+  background: #111;
+  border-radius: 5px;
+  padding: 2px 8px;
+  color: #ffffff;
+  border: 1px solid #333;
+}
+
+/* ---------------- FOOTER ---------------- */
+.footer {
+  text-align: center;
+  color: #ccc;
+  font-family: monospace;
+  margin-top: 5px;
+  padding: 20px 10px;
+  background: #141414;
+  border-radius: 10px;
+  box-shadow: 0 -2px 10px rgba(0, 0, 0, 0.4);
+}
+
+.footer-title {
+  font-weight: 700;
+  color: #00ff88;
+  margin-bottom: 5px;
+  font-size: 16px;
+}
+
+.footer-sub {
+  color: #bbb;
+  font-size: 14px;
+  margin-bottom: 8px;
+}
+
+.footer-team {
+  font-weight: 600;
+  color: #4b00ff;
+  margin-bottom: 4px;
+}
+
+.footer-names {
+  font-size: 13px;
+  color: #eee;
+  letter-spacing: 0.5px;
+}
+
+/* ---------------- SCROLL AREAS ---------------- */
+.stContainer {
+  background-color: transparent !important;
+  padding: 0 !important;
+  overflow-y: visible !important;
+}
+
+/* ---------------- OPTIONAL ERROR HIGHLIGHT ---------------- */
+textarea:has(> .error-line) {
+  background-color: #ffdddd !important;
+  color: #111 !important;
+}
